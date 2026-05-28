@@ -25,7 +25,7 @@ options=(!lto)
 
 build() {
     cd "$srcdir/$_pkgname-${pkgver}"
-     cargo build --release --features no-self-update --bin elan-init
+    cargo +stable build --release --features no-self-update --bin elan-init
 }
 
 package() {
