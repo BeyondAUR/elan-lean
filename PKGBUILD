@@ -7,7 +7,7 @@
 # Contributor: Jon Gjengset <jon@tsp.io>
 _pkgname=elan
 pkgname=${_pkgname}-lean
-pkgver=4.2.4
+pkgver=4.5.0
 pkgrel=1
 pkgdesc="A Lean version manager"
 arch=('x86_64')
@@ -19,7 +19,7 @@ provides=('lean-community' 'lean4')
 conflicts=('lean-bin' 'lean-git' 'lean4' 'lean-community')
 install='post.install'
 source=("elan-${pkgver}.tar.gz::https://github.com/leanprover/elan/archive/v${pkgver}.tar.gz")
-sha512sums=('9e48edfc10b1ff93ce81de5626dfcf1538cd7170e6fc8269c0c52ff58b58246f14aa38041a8d02881de1282087d3b1ec0109016d91b33be3761d65250b83c49c')
+sha512sums=('f503c693e33327e9750339cd25c32cca5c29684f2d23c2b1b9b96dc93090ec363370f4da325eeb14c43febbe4c8fd9c543145a33960ea567693ca02057e1d81d')
 _binlinks=('lean' 'leanchecker' 'leanpkg' 'lake')
 options=(!lto)
 
